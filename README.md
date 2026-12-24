@@ -144,6 +144,8 @@ Real screenshots from the local status page over live data
 
 ![SN64 Chutes detail](docs/screenshots/subnet-detail-sn64.png)
 
+![Mobile status page](docs/screenshots/mobile-status-page.png)
+
 ## Demo walkthrough
 
 Full 2–3 minute recording script: [DEMO-SCRIPT.md](DEMO-SCRIPT.md).

@@ -9,6 +9,9 @@ not a screenshot of a dashboard.
 Built for the 2026 Bittensor Global Hackathon, Track 2 (Developer Tools &
 Infrastructure). Read-only. No custody, no signing, **no API key required**.
 
+**Live demo:** https://subnetscope-five.vercel.app (status page, REST API,
+and MCP over HTTP at `POST /mcp`)
+
 ## Data sources (verified live, 2026-12-24)
 
 | Source | Provides | Key? |

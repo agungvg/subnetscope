@@ -125,3 +125,17 @@ integration (`fixtures/live-overview.json`, recorded live at block
    `/health` v0.2.0 block 9791726, `/v1/subnets/16/risk` red 90 with
    critical deregistration reason, `/` 200, `/subnet/64` 200,
    MCP HTTP initialize + `subnet_risk` SN16 OK.
+
+## Deployment (2026-12-24)
+
+- **Live:** https://subnetscope-five.vercel.app (Vercel production,
+  personal account agungvg; deployment `dpl_4QXALfUq7guaqhizag5hEBeNhT4s`
+  READY; aliases subnetscope-five.vercel.app,
+  subnetscope-agungvg.vercel.app)
+- Verified live 2026-12-24 ~16:52 WIB: `GET /` 200 status page
+  (62,489 bytes, flags rendered), `GET /health` 200
+  (v0.2.0, block 9791792, 143 subnets), `GET /v1/subnets/64/risk`
+  200 (Chutes green 0, deregistration safe rank 2/143, 98.13x lowest,
+  trend honestly `insufficient_history` on serverless),
+  `POST /mcp` initialize 200 (serverInfo subnetscope 0.2.0).
+- README updated locally with live URL; not yet pushed.
